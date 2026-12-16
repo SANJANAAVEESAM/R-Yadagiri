@@ -147,14 +147,14 @@ document.getElementById('time').textContent = EVENT_TIME;
   function sync(){b.textContent=a.paused?'🔇':'🔊'}
   a.addEventListener('play',sync);a.addEventListener('pause',sync);
   b.addEventListener('click',function(e){e.stopPropagation();if(a.paused){a.play().catch(function(){})}else{a.pause()}});
+  var evs=['touchend','pointerup','click','keydown'];
+  function unlock(e){
+    if(e&&e.target===b)return;
+    var q=a.play();
+    if(q&&q.then)q.then(function(){evs.forEach(function(n){document.removeEventListener(n,unlock,true)})}).catch(function(){});
+  }
   var p=a.play();
-  if(p&&p.catch)p.catch(function(){
-    document.addEventListener('pointerdown',function f(e){
-      if(e.target===b)return;
-      document.removeEventListener('pointerdown',f);
-      a.play().catch(function(){});
-    });
-  });
+  if(p&&p.catch)p.catch(function(){evs.forEach(function(n){document.addEventListener(n,unlock,true)})});
   sync();
 })();
 (function(){
