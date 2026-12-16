@@ -94,7 +94,6 @@ footer{color:var(--muted);font-size:.85rem;margin-top:24px}
     </div>
   </section>
 
-  <button class="btn" id="share">↗ షేర్ చేయండి · Share this invitation</button>
   <footer>కుటుంబ సభ్యులు · The Family</footer>
 </main>
 <script>
@@ -102,12 +101,6 @@ footer{color:var(--muted);font-size:.85rem;margin-top:24px}
 var EVENT_TIME = "1:00 PM";
 // -------------------
 document.getElementById('time').textContent = EVENT_TIME;
-document.getElementById('share').onclick = function(){
-  var url = location.href.split('#')[0];
-  var text = "దశదిన కర్మ ఆహ్వానం – రుంజ యాదగిరి గారు\n20 డిసెంబర్ 2026 · మారుతి గార్డెన్స్\n\n10th Day Ceremony Invitation – Late Runja Yadagiri\n20 Dec 2026 · Maruthi Gardens\n";
-  if(navigator.share){navigator.share({title:document.title,text:text,url:url}).catch(function(){})}
-  else{window.open("https://wa.me/?text="+encodeURIComponent(text+"\n"+url),"_blank")}
-};
 (function(){
   var s=document.getElementById('slides'),n=s.children.length,d=document.getElementById('dots');
   for(var i=0;i<n;i++)d.appendChild(document.createElement('i'));
