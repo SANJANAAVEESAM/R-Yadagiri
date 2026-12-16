@@ -99,16 +99,6 @@ footer{color:var(--muted);font-size:.85rem;margin-top:24px}
     <p>కార్యక్రమం అనంతరం భోజన ఏర్పాటు ఉంది.</p>
     <p class="en">A meal will be served after the ceremony.</p>
   </section>
-
-  <section class="card">
-    <h1 style="font-size:1.2rem">మీరు హాజరవుతారా? · Will you attend?</h1>
-    <div class="row">
-      <a class="btn primary" id="yes" href="#">✅ వస్తాము<br><span class="en" style="color:#fff">I'll attend</span></a>
-      <a class="btn" id="no" href="#">🙏 రాలేము<br><span class="en">Can't attend</span></a>
-    </div>
-    <p class="en" style="font-size:.95rem;margin-bottom:0">Your reply opens WhatsApp to the family.</p>
-  </section>
-
   <section class="card">
     <div class="label">సంప్రదించండి · Contact</div>
     <div class="row" style="margin-top:6px">
@@ -123,12 +113,8 @@ footer{color:var(--muted);font-size:.85rem;margin-top:24px}
 <script>
 // ---- Edit here ----
 var EVENT_TIME = "మధ్యాహ్నం 1:00 · 1:00 PM";
-var RSVP_PHONE = "918328661537";        // Sanjana
 // -------------------
 document.getElementById('time').textContent = EVENT_TIME;
-function wa(msg){return "https://wa.me/"+RSVP_PHONE+"?text="+encodeURIComponent(msg)}
-document.getElementById('yes').href = wa("నమస్కారం. రుంజ యాదగిరి గారి దశదిన కర్మకు హాజరవుతాము. / I will attend the 10th day ceremony on 20 Dec 2026.");
-document.getElementById('no').href  = wa("నమస్కారం. క్షమించండి, హాజరు కాలేము. మా ప్రగాఢ సానుభూతి. / Sorry, I can't attend. My deepest condolences.");
 document.getElementById('share').onclick = function(){
   var url = location.href.split('#')[0];
   var text = "దశదిన కర్మ ఆహ్వానం – రుంజ యాదగిరి గారు\n20 డిసెంబర్ 2026 · మారుతి గార్డెన్స్\n\n10th Day Ceremony Invitation – Late Runja Yadagiri\n20 Dec 2026 · Maruthi Gardens\n";
