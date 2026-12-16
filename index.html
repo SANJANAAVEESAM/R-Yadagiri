@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>దశదిన కర్మ ఆహ్వానం – Runja Yadagiri</title>
+<meta property="og:title" content="దశదిన కర్మ ఆహ్వానం · Runja Yadagiri">
+<meta property="og:description" content="20 December 2026 · Maruthi Gardens">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Telugu:wght@400;600&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3f1;--card:#fbfdfc;--ink:#1f2d2a;--muted:#5b6e69;--gold:#2f6b66;--line:#cfdcd8}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1a18;--card:#16231f;--ink:#e8f1ee;--muted:#93aaa4;--gold:#6fbfb5;--line:#2a3d38}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Serif Telugu','Cormorant Garamond',Georgia,serif;line-height:1.7;text-align:center}
+main{max-width:560px;margin:0 auto;padding:36px 16px 56px}
+.om{font-size:2rem;color:var(--gold)}
+.prayer{color:var(--muted);font-size:.95rem;margin:4px 0 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 20px;margin:0 0 18px}
+h1{font-size:1.45rem;margin:0 0 4px;font-weight:600}
+.en{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.15rem;color:var(--muted)}
+.name{font-size:1.7rem;color:var(--gold);margin:14px 0 2px;font-weight:600}
+.rule{width:60px;height:1px;background:var(--gold);margin:16px auto}
+.label{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.big{font-size:1.25rem;font-weight:600}
+a.btn,button.btn{display:block;width:100%;margin:10px 0 0;padding:14px;border-radius:10px;border:1px solid var(--gold);background:transparent;color:var(--ink);font:inherit;font-size:1rem;text-decoration:none;cursor:pointer}
+a.btn.primary{background:var(--gold);color:#fff;border-color:var(--gold)}
+.row{display:flex;gap:10px}.row>*{flex:1}
+.portrait{width:200px;height:250px;object-fit:cover;object-position:50% 20%;border-radius:100px 100px 14px 14px;border:3px solid var(--gold);margin:6px auto 14px;display:block}
+.slider{position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:10px}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;height:380px;background:rgba(127,127,127,.12);display:flex;align-items:center;justify-content:center}
+.slide img,.slide video{max-width:100%;max-height:100%;object-fit:contain}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:1.3rem;cursor:pointer}
+.nav.prev{left:6px}.nav.next{right:6px}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:10px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--gold)}
+footer{color:var(--muted);font-size:.85rem;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+  <div class="om">ॐ</div>
+  <p class="prayer">ఓం శాంతిః శాంతిః శాంతిః<br><span class="en">Om Shanti Shanti Shanti</span></p>
+
+  <section class="card">
+    <img class="portrait" src="photos/photo1.jpeg" alt="Runja Yadagiri">
+    <h1>దశదిన కర్మ ఆహ్వానం</h1>
+    <div class="en">Invitation to the 10th Day Ceremony</div>
+    <div class="name">రుంజ యాదగిరి గారు</div>
+    <div class="en">Late Runja Yadagiri</div>
+    <div class="rule"></div>
+    <p>వారి ఆత్మశాంతి కోసం నిర్వహించే దశదిన కర్మకు విచ్చేసి, కుటుంబాన్ని ఓదార్చి, వారికి నివాళులర్పించవలసిందిగా మనస్ఫూర్తిగా కోరుతున్నాము.</p>
+    <p class="en">With heavy hearts, we invite you to join us in prayer for the peace of the departed soul, and to share in remembering a life well lived.</p>
+  </section>
+
+  <section class="card">
+    <div class="label">స్మృతులు · In Loving Memory</div>
+    <div class="slider">
+      <div class="slides" id="slides">
+        <div class="slide"><img src="photos/photo3.jpeg" alt=""></div>
+        <div class="slide"><img src="photos/photo2.jpeg" alt=""></div>
+        <div class="slide"><img src="photos/photo5.jpeg" alt=""></div>
+        <div class="slide"><img src="photos/photo4.jpeg" alt=""></div>
+        <div class="slide"><img src="photos/photo6.jpeg" alt=""></div>
+        <div class="slide"><img src="photos/photo7.jpeg" alt=""></div>
+        <div class="slide"><video controls preload="metadata" playsinline src="photos/video1.mp4"></video></div>
+      </div>
+      <button class="nav prev" id="prev" aria-label="Previous">‹</button>
+      <button class="nav next" id="next" aria-label="Next">›</button>
+    </div>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <section class="card">
+    <div class="label">తేదీ · Date</div>
+    <div class="big">20 డిసెంబర్ 2026, ఆదివారం</div>
+    <div class="en">Sunday, 20 December 2026</div>
+    <div class="rule"></div>
+    <div class="label">సమయం · Time</div>
+    <div class="big" id="time">TIME_TBD</div>
+    <div class="rule"></div>
+    <div class="label">స్థలం · Venue</div>
+    <div class="big">మారుతి గార్డెన్స్</div>
+    <div class="en">Maruthi Gardens</div>
+    <a class="btn primary" href="https://share.google/HkuEJqPyFBMB410K9" target="_blank" rel="noopener">📍 మ్యాప్ చూడండి · View on Map</a>
+  </section>
+
+  <section class="card">
+    <p>కార్యక్రమం అనంతరం భోజన ఏర్పాటు ఉంది.</p>
+    <p class="en">A meal will be served after the ceremony.</p>
+  </section>
+
+  <section class="card">
+    <h1 style="font-size:1.2rem">మీరు హాజరవుతారా? · Will you attend?</h1>
+    <div class="row">
+      <a class="btn primary" id="yes" href="#">✅ వస్తాము<br><span class="en" style="color:#fff">I'll attend</span></a>
+      <a class="btn" id="no" href="#">🙏 రాలేము<br><span class="en">Can't attend</span></a>
+    </div>
+    <p class="en" style="font-size:.95rem;margin-bottom:0">Your reply opens WhatsApp to the family.</p>
+  </section>
+
+  <section class="card">
+    <div class="label">సంప్రదించండి · Contact</div>
+    <div class="row" style="margin-top:6px">
+      <a class="btn" href="tel:+918328661537">📞 Sanjana<br>8328661537</a>
+      <a class="btn" href="tel:+919063661537">📞 Mohit<br>9063661537</a>
+    </div>
+  </section>
+
+  <button class="btn" id="share">↗ షేర్ చేయండి · Share this invitation</button>
+  <footer>కుటుంబ సభ్యులు · The Family</footer>
+</main>
+<script>
+// ---- Edit here ----
+var EVENT_TIME = "TIME_TBD";           // e.g. "ఉదయం 11:00 · 11:00 AM"
+var RSVP_PHONE = "918328661537";        // Sanjana
+// -------------------
+document.getElementById('time').textContent = EVENT_TIME;
+function wa(msg){return "https://wa.me/"+RSVP_PHONE+"?text="+encodeURIComponent(msg)}
+document.getElementById('yes').href = wa("నమస్కారం. రుంజ యాదగిరి గారి దశదిన కర్మకు హాజరవుతాము. / I will attend the 10th day ceremony on 20 Dec 2026.");
+document.getElementById('no').href  = wa("నమస్కారం. క్షమించండి, హాజరు కాలేము. మా ప్రగాఢ సానుభూతి. / Sorry, I can't attend. My deepest condolences.");
+document.getElementById('share').onclick = function(){
+  var url = location.href.split('#')[0];
+  var text = "దశదిన కర్మ ఆహ్వానం – రుంజ యాదగిరి గారు\n20 డిసెంబర్ 2026 · మారుతి గార్డెన్స్\n\n10th Day Ceremony Invitation – Late Runja Yadagiri\n20 Dec 2026 · Maruthi Gardens\n";
+  if(navigator.share){navigator.share({title:document.title,text:text,url:url}).catch(function(){})}
+  else{window.open("https://wa.me/?text="+encodeURIComponent(text+"\n"+url),"_blank")}
+};
+(function(){
+  var s=document.getElementById('slides'),n=s.children.length,d=document.getElementById('dots');
+  for(var i=0;i<n;i++)d.appendChild(document.createElement('i'));
+  function cur(){return Math.round(s.scrollLeft/s.clientWidth)}
+  function upd(){var c=cur();[].forEach.call(d.children,function(e,i){e.className=i==c?'on':''})}
+  function go(i){s.scrollTo({left:Math.max(0,Math.min(n-1,i))*s.clientWidth,behavior:'smooth'})}
+  s.addEventListener('scroll',upd);
+  document.getElementById('prev').onclick=function(){go(cur()-1)};
+  document.getElementById('next').onclick=function(){go(cur()+1)};
+  var t=setInterval(function(){var v=s.querySelector('video');if(v&&!v.paused)return;go(cur()+1>=n?0:cur()+1)},4000);
+  s.addEventListener('pointerdown',function(){clearInterval(t)});
+  upd();
+})();
+</script>
+</body>
+</html>
