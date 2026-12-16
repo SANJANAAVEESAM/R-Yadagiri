@@ -33,7 +33,7 @@ a.btn.primary,button.btn.primary{background:var(--gold);color:#fff;border-color:
 .row{display:flex;gap:10px}.row>*{flex:1}
 .row3{flex-direction:column;gap:0}.row3 .btn{padding:12px;font-size:1rem;margin-top:8px}
 .hero{width:100%;height:auto;display:block;border-radius:14px;margin:0 0 18px;box-shadow:0 2px 14px rgba(0,0,0,.25)}
-.pframe{position:relative;width:230px;margin:14px auto 56px}
+.pframe{width:300px;max-width:100%;margin:6px auto 12px}.pframe svg{width:100%;height:auto;display:block}
 .portrait{width:200px;height:250px;object-fit:cover;object-position:50% 20%;border-radius:50%;border:4px solid var(--gold);display:block;margin:0 auto;box-shadow:0 0 0 6px var(--card),0 0 0 8px var(--gold),0 0 0 15px var(--card),0 0 0 16px var(--line)}
 .sprig{position:absolute;left:50%;bottom:-48px;width:290px;height:auto;transform:translateX(-50%)}
 .slider{position:relative}
@@ -60,24 +60,7 @@ footer{color:var(--muted);font-size:.85rem;margin-top:24px}
   <p class="prayer">ఓం శాంతిః శాంతిః శాంతిః<br><span class="en">Om Shanti Shanti Shanti</span></p>
 
   <section class="card">
-    <div class="pframe">
-      <img class="portrait" src="photos/photo1.jpeg" alt="Runja Yadagiri">
-      <svg class="sprig" viewBox="0 0 300 70" aria-hidden="true">
-        <g fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round">
-          <path d="M150 52 C110 62 60 58 22 28"/><path d="M150 52 C190 62 240 58 278 28"/>
-        </g>
-        <g fill="var(--gold)" opacity=".85">
-          <ellipse cx="46" cy="40" rx="10" ry="4.5" transform="rotate(-35 46 40)"/><ellipse cx="74" cy="53" rx="10" ry="4.5" transform="rotate(-10 74 53)"/>
-          <ellipse cx="104" cy="58" rx="10" ry="4.5" transform="rotate(8 104 58)"/><ellipse cx="30" cy="24" rx="8" ry="3.5" transform="rotate(-60 30 24)"/>
-          <ellipse cx="254" cy="40" rx="10" ry="4.5" transform="rotate(35 254 40)"/><ellipse cx="226" cy="53" rx="10" ry="4.5" transform="rotate(10 226 53)"/>
-          <ellipse cx="196" cy="58" rx="10" ry="4.5" transform="rotate(-8 196 58)"/><ellipse cx="270" cy="24" rx="8" ry="3.5" transform="rotate(60 270 24)"/>
-        </g>
-        <g>
-          <circle cx="150" cy="46" r="9" fill="var(--card)" stroke="var(--gold)" stroke-width="2"/><circle cx="150" cy="46" r="3.5" fill="var(--gold)"/>
-          <circle cx="132" cy="53" r="5" fill="var(--card)" stroke="var(--gold)" stroke-width="1.6"/><circle cx="168" cy="53" r="5" fill="var(--card)" stroke="var(--gold)" stroke-width="1.6"/>
-        </g>
-      </svg>
-    </div>
+    <div class="pframe" id="pframe" role="img" aria-label="Runja Yadagiri"></div>
     <h1>దశదిన కర్మ ఆహ్వానం</h1>
     <div class="en">Invitation to the 10th Day Ceremony</div>
     <div class="name">రుంజ యాదగిరి గారు</div>
@@ -174,6 +157,20 @@ document.getElementById('time').textContent = EVENT_TIME;
   var p=a.play();
   if(p&&p.then)p.then(function(){g.classList.add('hide');setTimeout(function(){g.style.display='none'},600)}).catch(function(){});
   sync();
+})();
+(function(){
+  var cx=170,cy=190,rx=122,ry=150,s='<defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d98b"/><stop offset=".35" stop-color="#b8893a"/><stop offset=".65" stop-color="#f0d27a"/><stop offset="1" stop-color="#8a621f"/></linearGradient><clipPath id="pc"><ellipse cx="170" cy="190" rx="100" ry="128"/></clipPath></defs>';
+  var pts=[];for(var i=0;i<=120;i++){var a=i/120*Math.PI*2,w=Math.sin(a*10)*7;pts.push([cx+(rx+w)*Math.cos(a),cy+(ry+w)*Math.sin(a)])}
+  s+='<path d="M'+pts.map(function(p){return p[0].toFixed(1)+' '+p[1].toFixed(1)}).join(' L')+'Z" fill="none" stroke="#3f7d5a" stroke-width="3.5" stroke-linejoin="round"/>';
+  for(var k=0;k<30;k++){var a=k/30*Math.PI*2,x=cx+rx*Math.cos(a),y=cy+ry*Math.sin(a),t=Math.atan2(ry*Math.cos(a),-rx*Math.sin(a))*180/Math.PI,d=k%2?1:-1;
+    s+='<g transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+') rotate('+t.toFixed(0)+')"><path d="M0 0 C6 '+(d*10)+' 18 '+(d*14)+' 26 '+(d*8)+' C16 '+(d*2)+' 8 '+(d*-2)+' 0 0Z" fill="'+(k%4<2?'#4c9468':'#2f6b46')+'"/></g>'}
+  var cols=['#e9778f','#f5b04a','#f6e3a1'];
+  for(var f=0;f<10;f++){var b=f/10*Math.PI*2+0.15,x2=cx+rx*Math.cos(b),y2=cy+ry*Math.sin(b);
+    s+='<g transform="translate('+x2.toFixed(1)+' '+y2.toFixed(1)+')">';
+    for(var p=0;p<6;p++)s+='<ellipse cx="0" cy="-9" rx="5" ry="8" fill="'+cols[f%3]+'" transform="rotate('+(p*60)+')"/>';
+    s+='<circle r="4.2" fill="#8a4a1a"/></g>'}
+  s+='<ellipse cx="170" cy="190" rx="103" ry="131" fill="#fff"/><image href="photos/photo1.jpeg" x="70" y="60" width="200" height="274" preserveAspectRatio="xMidYMin slice" clip-path="url(#pc)"/><ellipse cx="170" cy="190" rx="100" ry="128" fill="none" stroke="url(#gg)" stroke-width="3.5"/>';
+  document.getElementById('pframe').innerHTML='<svg viewBox="20 30 300 320">'+s+'</svg>';
 })();
 </script>
 </body>
