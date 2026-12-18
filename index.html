@@ -25,6 +25,10 @@ main{max-width:560px;margin:0 auto;padding:36px 16px 56px}
 h1{font-size:1.45rem;margin:0 0 4px;font-weight:600}
 .en{font-family:'Noto Serif',Georgia,serif;font-size:1.05rem;font-weight:500;color:var(--muted);font-variant-numeric:lining-nums}
 .name{font-size:1.7rem;color:var(--gold);margin:14px 0 2px;font-weight:600}
+.role{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px auto 0;max-width:100%}
+.role::before,.role::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.role::after{background:linear-gradient(270deg,transparent,var(--gold))}
+.role span{font-family:'Noto Serif',Georgia,serif;font-style:italic;font-size:clamp(.5rem,2.4vw,.7rem);letter-spacing:.08em;text-transform:uppercase;color:var(--gold);line-height:1.5;white-space:nowrap}
 .rule{width:60px;height:1px;background:var(--gold);margin:16px auto}
 .label{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .big{font-size:1.25rem;font-weight:600}
@@ -62,6 +66,7 @@ footer{color:var(--muted);font-size:.85rem;margin-top:24px}
     <div class="en">Invitation to the 10th Day Ceremony</div>
     <div class="name">రుంజ యాదగిరి గారు</div>
     <div class="en">Late Runja Yadagiri</div>
+    <div class="role"><span>Rtd. Assistant Secretary to the Director</span></div>
     <div class="rule"></div>
     <p>వారి ఆత్మశాంతి కోసం నిర్వహించే దశదిన కర్మకు విచ్చేసి, వారికి నివాళులర్పించవలసిందిగా మనస్ఫూర్తిగా కోరుతున్నాము.</p>
     <p class="en">With heavy hearts, we invite you to join us in prayer for the peace of the departed soul, and to share in remembering a life well lived.</p>
